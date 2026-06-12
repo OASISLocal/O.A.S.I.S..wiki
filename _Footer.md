@@ -1,4 +1,3 @@
----
-<div align="center">
-  <sub><b>O.A.S.I.S. Documentation</b> • <a href="Home">Inicio</a> • <a href="https://github.com/OASIS-AI/oasis">Repositorio Principal</a> • <a href="https://discord.gg/88yfW5UwGC">Discord Oficial</a></sub>
-</div>
+[Wiki Home](https://www.google.com/search?q=Home) • [Installation Guide](https://www.google.com/search?q=Installation) • [Memory System](https://www.google.com/search?q=Memory) • [PC Control](https://www.google.com/search?q=Automation) • [Community](https://discord.gg/88yfW5UwGC)
+
+O.A.S.I.S. — Operative Autonomous System for Intelligent Services Built with open source for people who believe their data belongs to them.
